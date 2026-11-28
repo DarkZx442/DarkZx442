@@ -7,10 +7,10 @@
 <br/><br/>
 
 <!-- Contato -->
-<a href="https://wa.me/5511944983008" target="_blank"><img src="./card-whatsapp.svg" alt="WhatsApp" width="210" /></a>
-<a href="mailto:gabriel.bacci011x@gmail.com" target="_blank"><img src="./card-email.svg" alt="E-mail" width="210" /></a>
-<a href="https://hxresy-dev.com.br" target="_blank"><img src="./card-site.svg" alt="Site" width="210" /></a>
-<a href="https://www.linkedin.com/in/gabriel-bacci/" target="_blank"><img src="./card-linkedin.svg" alt="LinkedIn" width="210" /></a>
+<a href="https://wa.me/5511944983008" target="_blank"><img src="./card-whatsapp.svg" alt="WhatsApp" width="200" /></a>
+<a href="mailto:gabriel.bacci011x@gmail.com" target="_blank"><img src="./card-email.svg" alt="E-mail" width="200" /></a>
+<a href="https://hxresy-dev.com.br" target="_blank"><img src="./card-site.svg" alt="Site" width="200" /></a>
+<a href="https://www.linkedin.com/in/gabriel-bacci/" target="_blank"><img src="./card-linkedin.svg" alt="LinkedIn" width="200" /></a>
 
 <br/><br/>
 
