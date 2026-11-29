@@ -55,7 +55,7 @@ function header() {
     <g transform="translate(64 62) scale(1.55)" fill="${C.ink}">${wordmarkPaths}
       <rect class="cursor" x="306.8" y="70" width="34" height="10" fill="${C.heresy}"/>
     </g>
-    <text x="68" y="246" class="mono" font-size="15" fill="${C.muted}">Desenvolvedor full-stack · Designer de marca</text>
+    <text x="68" y="246" class="mono" font-size="15" fill="${C.muted}">Gabriel Bacci · Desenvolvedor full-stack · Designer de marca</text>
   </g>
   <rect x=".5" y=".5" width="1199" height="299" rx="19.5" stroke="${C.line}"/>
 </svg>`;
@@ -160,6 +160,8 @@ function sheet(t) {
   .cta{font-weight:700;font-size:36px;letter-spacing:-.03em;line-height:1.05}
   .cta::after{content:"";display:inline-block;width:.45em;height:.12em;background:${C.heresy};margin-left:.1em}
   .ctatext{margin-top:14px;font-size:14px;line-height:1.55;color:${C.ink}bb;max-width:330px}
+  .where{margin-top:18px;font-family:JB,monospace;text-transform:uppercase;letter-spacing:.18em;font-size:10px;color:${C.ink}99}
+  .where::before{content:"";display:inline-block;width:7px;height:7px;background:${C.heresy};margin-right:9px}
   .c{display:flex;justify-content:space-between;align-items:baseline;padding:9px 0;border-bottom:1px solid ${C.ink}22} .c:last-child{border-bottom:0}
   .ck{font-size:9.5px;color:${C.ink}99} .cv{font-weight:500;font-size:14px}
 </style></head><body><div class="sheet">
@@ -184,7 +186,7 @@ function sheet(t) {
     </div>
   </div>
   <div class="foot">
-    <div><p class="cta">${esc(t.ctaTitle)}</p><p class="ctatext">${esc(t.ctaText)}</p></div>
+    <div><p class="cta">${esc(t.ctaTitle)}</p><p class="ctatext">${esc(t.ctaText)}</p><p class="where">${esc(t.ctaWhere)}</p></div>
     <div>${contacts}</div>
   </div>
 </div></body></html>`;

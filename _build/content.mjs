@@ -3,7 +3,7 @@
 export const contact = {
   whatsapp: { label: "(11) 94498-3008", href: "https://wa.me/5511944983008" },
   email: { label: "gabriel.bacci011x@gmail.com", href: "mailto:gabriel.bacci011x@gmail.com" },
-  site: { label: "hxresy-dev.com.br", href: "https://hxresy-dev.com.br" },
+  site: { label: "hxresy-dev.com.br", href: "https://www.hxresy-dev.com.br" },
   linkedin: { label: "/in/gabriel-bacci", href: "https://www.linkedin.com/in/gabriel-bacci/" },
   github: { label: "github.com/DarkZx442", href: "https://github.com/DarkZx442" },
 };
@@ -11,7 +11,7 @@ export const contact = {
 export const sheets = {
   pt: {
     lang: "pt-BR",
-    top: ["Portfólio · 2026", "hxresy-dev.com.br", "Dev + design de marca"],
+    top: ["Portfólio · 2026", "Gabriel Bacci · São Paulo, SP", "Dev + design de marca"],
     headline: ["Desenvolvedor full-stack e designer de marca.", "Eu transformo ideias em ", "produtos e marcas", " que funcionam."],
     about:
       "Construo do front ao back: sistemas de gestão, ERPs, apps mobile-first e landing pages animadas. Também desenho identidades de marca, do conceito ao guia de uso.",
@@ -48,11 +48,12 @@ export const sheets = {
     ],
     ctaTitle: "Bora construir algo?",
     ctaText: "Tem um projeto, uma ideia ou uma marca para tirar do papel? Me chama que eu respondo.",
+    ctaWhere: "São Paulo, SP · atendo remoto",
     contactLabels: { whatsapp: "WhatsApp", email: "E-mail", site: "Site", linkedin: "LinkedIn", github: "GitHub" },
   },
   en: {
     lang: "en",
-    top: ["Portfolio · 2026", "hxresy-dev.com.br", "Dev + brand design"],
+    top: ["Portfolio · 2026", "Gabriel Bacci · São Paulo, Brazil", "Dev + brand design"],
     headline: ["Full-stack developer and brand designer.", "I turn ideas into ", "products and brands", " that work."],
     about:
       "I build from front to back: management systems, ERPs, mobile-first apps and animated landing pages. I also design brand identities, from concept to usage guide.",
@@ -89,6 +90,7 @@ export const sheets = {
     ],
     ctaTitle: "Let's build something?",
     ctaText: "Got a project, an idea or a brand to bring to life? Reach out and I'll get back to you.",
+    ctaWhere: "São Paulo, Brazil · working remotely",
     contactLabels: { whatsapp: "WhatsApp", email: "Email", site: "Website", linkedin: "LinkedIn", github: "GitHub" },
   },
 };
