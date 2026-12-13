@@ -21,6 +21,13 @@ export const sheets = {
       ["Hoje", "CEO The Saints · Arquiteto"],
     ],
     markChip: "hxresy · /dev",
+    saints: {
+      title: ["Minha empresa: ", "The Saints"],
+      tag: "Fundador & CEO · 2026",
+      text: "A The Saints Desenvolvimentos faz software sob encomenda, automação e produtos digitais. A marca também é minha: do conceito com brilho ao vetor chapado, pronto para bordado e registro.",
+      steps: [["01", "Conceito"], ["02", "Símbolo"], ["03", "Vetor"]],
+      shirt: ["04", "Aplicação: a camisa", "Frente · costas"],
+    },
     projectsTitle: ["O que eu ", "construí"],
     projectsCount: "05 projetos",
     projects: [
@@ -66,6 +73,13 @@ export const sheets = {
       ["Now", "CEO The Saints · Architect"],
     ],
     markChip: "hxresy · /dev",
+    saints: {
+      title: ["My company: ", "The Saints"],
+      tag: "Founder & CEO · 2026",
+      text: "The Saints Desenvolvimentos builds custom software, automation and digital products. I designed the brand too: from the glowing concept to a flat vector ready for embroidery and trademark filing.",
+      steps: [["01", "Concept"], ["02", "Symbol"], ["03", "Vector"]],
+      shirt: ["04", "Applied: the shirt", "Front · back"],
+    },
     projectsTitle: ["What I ", "built"],
     projectsCount: "05 projects",
     projects: [

@@ -156,6 +156,18 @@ function sheet(t) {
   .stitle{font-weight:500;font-size:14px} .ssub{font-size:12.5px;color:${C.muted};margin-top:3px;line-height:1.45}
   .tool{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid ${C.line}} .tool:last-child{border-bottom:0}
   .tk{font-size:9.5px;color:${C.muted};padding-top:2px} .tv{font-size:13px;line-height:1.5}
+  .saints{margin-top:26px;border-top:1px solid ${C.ink}33;padding-top:20px}
+  .sgrid{display:grid;grid-template-columns:1fr 150px 150px 150px;gap:12px;margin-top:14px;align-items:start}
+  .stext{font-size:13.5px;line-height:1.6;color:${C.ink}dd;padding-right:8px}
+  .sstep{border:1px solid ${C.line};border-radius:10px;overflow:hidden;background:#000}
+  .sstep img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+  .sstep img.contain{object-fit:contain;padding:12px}
+  .slabel{display:flex;gap:8px;align-items:baseline;padding:8px 10px;background:${C.surface};font-size:12.5px;font-weight:500}
+  .slabel b,.shirtcap b{font-family:JB,monospace;font-weight:400;font-size:9.5px;color:${C.heresy};letter-spacing:.1em}
+  .shirt{margin-top:12px;border:1px solid ${C.line};border-radius:12px;overflow:hidden;background:#eceae8}
+  .shirt img{display:block;width:100%}
+  .shirtcap{display:flex;justify-content:space-between;align-items:baseline;padding:10px 14px;background:${C.surface};font-size:13px;font-weight:500}
+  .shirtcap span:last-child{font-family:JB,monospace;text-transform:uppercase;letter-spacing:.18em;font-size:9.5px;color:${C.muted};font-weight:400}
   .foot{background:linear-gradient(135deg,${C.deep},${C.soft} 55%,${C.surface});padding:40px 56px 44px;display:grid;grid-template-columns:1fr 330px;gap:36px;align-items:end}
   .cta{font-weight:700;font-size:36px;letter-spacing:-.03em;line-height:1.05}
   .cta::after{content:"";display:inline-block;width:.45em;height:.12em;background:${C.heresy};margin-left:.1em}
@@ -179,6 +191,14 @@ function sheet(t) {
     <div class="sec">
       <div class="shead"><h2>${esc(t.projectsTitle[0])}<em>${esc(t.projectsTitle[1])}</em></h2><span class="tag">${esc(t.projectsCount)}</span></div>
       ${proj}
+    </div>
+    <div class="saints">
+      <div class="shead"><h2>${esc(t.saints.title[0])}<em>${esc(t.saints.title[1])}</em></h2><span class="tag">${esc(t.saints.tag)}</span></div>
+      <div class="sgrid">
+        <p class="stext">${esc(t.saints.text)}</p>
+        ${t.saints.steps.map(([n, label], i) => `<div class="sstep"><img src="${["saints-conceito.webp", "saints-monograma.webp", "saints-lockup.svg"][i]}" class="${i === 2 ? "contain" : ""}" alt=""><p class="slabel"><b>${n}</b>${esc(label)}</p></div>`).join("")}
+      </div>
+      <div class="shirt"><img src="saints-camisa.webp" alt=""><p class="shirtcap"><span><b>${t.saints.shirt[0]}</b>&nbsp;&nbsp;${esc(t.saints.shirt[1])}</span><span>${esc(t.saints.shirt[2])}</span></p></div>
     </div>
     <div class="cols">
       <div><div class="shead"><h2>${esc(t.pathTitle)}</h2><span class="tag">${esc(t.pathTag)}</span></div>${path}</div>
@@ -213,7 +233,7 @@ async function renderSheet(lang) {
     "--disable-gpu",
     "--hide-scrollbars",
     "--force-device-scale-factor=2",
-    "--window-size=900,3200",
+    "--window-size=900,4400",
     "--virtual-time-budget=4000",
     `--screenshot=${raw}`,
     pathToFileURL(html).href,
