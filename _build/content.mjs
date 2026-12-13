@@ -34,7 +34,9 @@ export const sheets = {
     pathTag: "Experiência & formação",
     path: [
       ["2025 — atual", "Arquiteto de Software", "Grupo de 4 empresas: Star Puxadores, Subliminox, Elitinox e InovPool."],
-      ["2023 — 2025", "Aplicações Mobile", "Certificações · Fundação Bradesco"],
+      ["2024 — atual", "Engenharia Elétrica", "UNICAMP"],
+      ["2026 — atual", "Gestão de Marketing · Engenharia de Software", "Gestão de Marketing na PUC · graduações em andamento"],
+      ["2023 — 2026", "Cursos e certificações", "Cibersegurança, criptografia, POO avançada, ISO 27001, MCP com IA · Alura, UNICAMP e Fundação Bradesco"],
       ["2020 — 2023", "Técnico em Análise e Desenvolvimento de Sistemas", "Etec João Belarmino"],
     ],
     toolsTitle: "Ferramentas",
@@ -76,7 +78,9 @@ export const sheets = {
     pathTag: "Experience & education",
     path: [
       ["2025 — now", "Software Architect", "Group of 4 companies: Star Puxadores, Subliminox, Elitinox and InovPool."],
-      ["2023 — 2025", "Mobile Applications", "Certifications · Fundação Bradesco"],
+      ["2024 — now", "Electrical Engineering", "UNICAMP"],
+      ["2026 — now", "Marketing Management · Software Engineering", "Marketing Management at PUC · degrees in progress"],
+      ["2023 — 2026", "Courses and certifications", "Cybersecurity, cryptography, advanced OOP, ISO 27001, MCP with AI · Alura, UNICAMP and Fundação Bradesco"],
       ["2020 — 2023", "Technical degree in Systems Analysis and Development", "Etec João Belarmino"],
     ],
     toolsTitle: "Tools",
