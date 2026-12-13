@@ -18,7 +18,7 @@ export const sheets = {
     facts: [
       ["Foco", "Sistemas & Marcas"],
       ["Stack principal", "Next.js · Supabase"],
-      ["Hoje", "Arquiteto de Software"],
+      ["Hoje", "CEO The Saints · Arquiteto"],
     ],
     markChip: "hxresy · /dev",
     projectsTitle: ["O que eu ", "construí"],
@@ -33,6 +33,7 @@ export const sheets = {
     pathTitle: "Trajetória",
     pathTag: "Experiência & formação",
     path: [
+      ["2026 — atual", "Fundador & CEO", "The Saints Desenvolvimentos: software sob encomenda, automação e produtos digitais."],
       ["2025 — atual", "Arquiteto de Software", "Grupo de 4 empresas: Star Puxadores, Subliminox, Elitinox e InovPool."],
       ["2024 — atual", "Engenharia Elétrica", "UNICAMP"],
       ["2026 — atual", "Gestão de Marketing · Engenharia de Software", "PUC e Universidade São Francisco · em andamento"],
@@ -62,7 +63,7 @@ export const sheets = {
     facts: [
       ["Focus", "Systems & Brands"],
       ["Main stack", "Next.js · Supabase"],
-      ["Now", "Software Architect"],
+      ["Now", "CEO The Saints · Architect"],
     ],
     markChip: "hxresy · /dev",
     projectsTitle: ["What I ", "built"],
@@ -77,6 +78,7 @@ export const sheets = {
     pathTitle: "Path",
     pathTag: "Experience & education",
     path: [
+      ["2026 — now", "Founder & CEO", "The Saints Desenvolvimentos: custom software, automation and digital products."],
       ["2025 — now", "Software Architect", "Group of 4 companies: Star Puxadores, Subliminox, Elitinox and InovPool."],
       ["2024 — now", "Electrical Engineering", "UNICAMP"],
       ["2026 — now", "Marketing Management · Software Engineering", "PUC and Universidade São Francisco · in progress"],
